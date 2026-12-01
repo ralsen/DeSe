@@ -580,7 +580,7 @@ ShellyPro3EM-ECE334F6A15C:
     - [5, year]
   channel_0:
     ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
-    Name: 'Energy meter'            # name of the channel that is to be displayed in the legend of the graph.
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
     rrd_DS: total_act_power         # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
     color: '#00FF00'                # color of the line in the graph.
     Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
@@ -601,7 +601,275 @@ ShellyPro3EM-ECE334F6A15C:
     color: '#00FF00'                # color of the line in the graph.
     Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
 
+ShellyPlugMG3-70AF09E2D670:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Kugellampen_consumption, channel_1]
+    - [Kugellampen_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
 
+ShellyPlugMG3-70AF09E5613C:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Therme_consumption, channel_1]
+    - [Therme_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-9070694E9EF4:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Kuehlschrank_Kueche_consumption, channel_1]
+    - [Kuehlschrank_Kueche_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-70AF09E1AFF0:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Geschirrspüler_consumption, channel_1]
+    - [Geschirrspüler_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-70AF09E0B190:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Kühlschrank_Keller_consumption, channel_1]
+    - [Kühlschrank_Keller_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-089272592414:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [IT_consumption, channel_1]
+    - [IT_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-089272592458:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [DSL_consumption, channel_1]
+    - [DSL_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-B81F3F571C80:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Mikrowelle_consumption, channel_1]
+    - [Mikrowelle_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-9070696D3304:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Kaffeemaschine_consumption, channel_1]
+    - [Kaffeemaschine_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
+ShellyPlugMG3-9070696D3304:
+  category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
+  split:
+    - [Fernseher_consumption, channel_1]
+    - [Fernseher_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
 
 last_diagram: this_item_is_used_to_mark_the_end_of_the_diagram_list
 # -----------------------------------------------------------------------------------------------------------------

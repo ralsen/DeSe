@@ -894,6 +894,82 @@ DataStores:
         total:
             CSV_MODE: 'CHANGE'
 
+    S3PL-30110EU:
+        Commons:                 # these are Values for the messages/Datasets, they are mandatory and must have always the same names
+            TIMEOUT: 180         # time in units defined in config.yml, set both to 0 if no timeout check is needed
+            RELOAD_TIMEOUT: 180  # default time ro reload TIME counter
+            CSV_FORMAT: MULTI
+            YML_FORMAT: SINGLE
+            __WEB__:
+                - ['S3PL-30110EU', __Devider, DIV_DATA]
+                - [Name, name, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
+                - [Type, Type, CURRENT_DATA]
+                - [uptime, uptime, CURRENT_DATA]
+                - ['Power Infos', __Devider, DIV_DATA]
+                - [Power, apower, CURRENT_DATA]
+                - [Energy, aenergy_total, CURRENT_DATA]
+                - [Voltage, voltage, CURRENT_DATA]
+                - [Current, current, CURRENT_DATA]
+                - [Frequency, freq, CURRENT_DATA]
+                - [Temperature, temperature_tC, CURRENT_DATA]
+                - [Output, output, CURRENT_DATA]
+                - [Source, source, CURRENT_DATA]
+                - [aenergy_total, aenergy_total, CURRENT_DATA]
+                - [aenergy_by_minute, aenergy_by_minute, CURRENT_DATA]
+                - [aenergy_minute_ts, aenergy_minute_ts, CURRENT_DATA]
+                - [ret_aenergy, ret_aenergy, CURRENT_DATA]
+                - [DataStore Statistics, __Devider, DIV_DATA]
+            
+            __RRD_DB__:
+                - [[OUTFILE, §Commons, Store],
+                  [SELF, §apower, CURRENT_DATA],      # channel 0 in rrd
+                  [SELF, §aenergy_total, CURRENT_DATA],   # channel 1 in rrd
+                  [SELF, §voltage, CURRENT_DATA],   # channel 5 in rrd
+                  [SELF, §current, CURRENT_DATA],   # channel 6 in rrd
+                  [SELF, §freq, CURRENT_DATA],   # channel 7 in rrd
+                  [SELF, §temperature_tC, CURRENT_DATA],
+                  [SELF, CONST, 0],   # channel 8 in rrd
+                  [SELF, CONST, 0],
+                  [SELF, CONST, 0],
+                  [SELF, CONST, 0],
+                  [SELF, CONST, 0]]   # channel 9 in rrd
+        __Devider:
+            DIV_DATA: "- - - - >"
+        name:                 
+            CSV_MODE: 'CHANGE'
+        clearname:                 
+            CSV_MODE: 'CHANGE'
+        Type:                 
+            CSV_MODE: 'CHANGE'
+        IP: 
+            CSV_MODE: 'CHANGE'
+        Hardware: 
+            CSV_MODE: 'CHANGE'
+        uptime:
+        source:
+            CSV_MODE: 'CHANGE'
+        apower:
+            CSV_MODE: 'CHANGE'
+        aenergy_total:
+            CSV_MODE: 'CHANGE'
+        aenergy_by_minute:
+            CSV_MODE: 'CHANGE'
+        aenergy_minute_ts:
+            CSV_MODE: 'CHANGE'
+        ret_aenergy:    
+            CSV_MODE: 'CHANGE'
+        voltage:
+            CSV_MODE: 'CHANGE'  
+        current:
+            CSV_MODE: 'CHANGE'
+        freq:
+            CSV_MODE: 'CHANGE'
+        output:
+            CSV_MODE: 'CHANGE'
+        temperature_tC:
+            CSV_MODE: 'CHANGE'
+
     S3PM-001PCEU16:
         Commons:                 # these are Values for the messages/Datasets, they are mandatory and must have always the same names
             TIMEOUT: 180         # time in units defined in config.yml, set both to 0 if no timeout check is needed
