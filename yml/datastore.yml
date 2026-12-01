@@ -132,6 +132,7 @@ DataStores:
                 - [ESP Infos, __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
                 - [Hostname, hostname, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Architecture, Architecture, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
@@ -163,6 +164,8 @@ DataStores:
             DIV_DATA: "- - - - >"
         name:                   # this is the full name "Devicename+MAC"
         hostname:               # this is the Devicename only, given by user    
+        clearname:              # this is the clear name, given by user
+            CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
         Architecture: 
@@ -397,6 +400,7 @@ DataStores:
                 - [ESP Infos, __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
                 - [Hostname, hostname, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Architecture, Architecture, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
@@ -425,6 +429,8 @@ DataStores:
         name:                   # this is the full name "Devicename+MAC"
             CSV_MODE: 'CHANGE'
         hostname:               # this is the Devicename only, given by user    
+            CSV_MODE: 'CHANGE'
+        clearname:              # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -480,6 +486,7 @@ DataStores:
                 - [ESP Infos, __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
                 - [Hostname, hostname, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Architecture, Architecture, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
@@ -507,6 +514,8 @@ DataStores:
             DIV_DATA: "- - - - >"
         name:                   # this is the full name "Devicename+MAC"
         hostname:               # this is the Devicename only, given by user    
+        clearname:              # this is the clear name, given by user
+            CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
         Architecture: 
@@ -566,6 +575,7 @@ DataStores:
                 - [ESP Infos, __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
                 - [Hostname, hostname, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Architecture, Architecture, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
@@ -597,6 +607,8 @@ DataStores:
         name:                   # this is the full name "Devicename+MAC"
             CSV_MODE: 'CHANGE'
         hostname:               # this is the Devicename only, given by user    
+            CSV_MODE: 'CHANGE'
+        clearname:              # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -660,6 +672,7 @@ DataStores:
                 - [ESP Infos, __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
                 - [Hostname, hostname, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Architecture, Architecture, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
@@ -693,6 +706,8 @@ DataStores:
         name:                   # this is the full name "Devicename+MAC"
             CSV_MODE: 'CHANGE'
         hostname:               # this is the Devicename only, given by user    
+            CSV_MODE: 'CHANGE'
+        clearname:              # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -760,6 +775,7 @@ DataStores:
                 - [ESP Infos, __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
                 - [Hostname, hostname, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Architecture, Architecture, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
@@ -795,6 +811,8 @@ DataStores:
         name:                   # this is the full name "Devicename+MAC"
             CSV_MODE: 'CHANGE'
         hostname:               # this is the Devicename only, given by user    
+            CSV_MODE: 'CHANGE'
+        clearname:               # this is the Devicename only, given by user    
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -865,6 +883,7 @@ DataStores:
             __WEB__:
                 - ['Solar Infos', __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [IP, IP, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
                 - [Uptime, uptime, CURRENT_DATA]
@@ -880,6 +899,8 @@ DataStores:
         __Devider:
             DIV_DATA: "- - - - >"
         name:                 
+            CSV_MODE: 'CHANGE'
+        clearname:                 
             CSV_MODE: 'CHANGE'
         Hardware:                 
             CSV_MODE: 'CHANGE'
@@ -1012,6 +1033,7 @@ DataStores:
             __WEB__:
                 - ['Powermeter Infos', __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
                 - [MAC, mac, CURRENT_DATA]
                 - [Uptime, uptime, CURRENT_DATA]
@@ -1054,6 +1076,8 @@ DataStores:
         __Devider:
             DIV_DATA: "- - - - >"
         name:                 
+            CSV_MODE: 'CHANGE'
+        clearname:             
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
@@ -1133,6 +1157,7 @@ DataStores:
             __WEB__:
                 - ['Aquarium Infos', __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
                 - ['Power Infos', __Devider, DIV_DATA]
                 - [Power_0, power_0, CURRENT_DATA]
@@ -1150,6 +1175,8 @@ DataStores:
         __Devider:
             DIV_DATA: "- - - - >"
         name:                 
+            CSV_MODE: 'CHANGE'
+        clearname:             
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
@@ -1173,6 +1200,7 @@ DataStores:
             __WEB__:
                 - ['Solar Infos', __Devider, DIV_DATA]
                 - [Name, name, CURRENT_DATA]
+                - [Klarname, clearname, CURRENT_DATA]
                 - [Type, Type, CURRENT_DATA]
                 - ['Power Infos', __Devider, DIV_DATA]
                 - [Power, Power, CURRENT_DATA]
@@ -1183,6 +1211,8 @@ DataStores:
         __Devider:
             DIV_DATA: "- - - - >"
         name:                 
+            CSV_MODE: 'CHANGE'
+        clearname:             
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
