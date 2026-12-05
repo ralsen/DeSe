@@ -209,9 +209,10 @@ class webserverHandler(BaseHTTPRequestHandler):
     def getDeviceInfo(self) -> dict:
         valuelist = {}
         for store in self.cfg['__Dstore__'].ds:
-            valuelist[store] = {'info': {}}
             try:
                 store_ds = self.cfg['__Dstore__'].ds[store]
+                listname = store_ds['clearname']['CURRENT_DATA']
+                valuelist[listname] = {'info': {}}
                 for web in store_ds['Commons']['__WEB__']:
                     newVal = str(store_ds[web[1]][web[2]])
                     if web[2] == 'CURRENT_DATA':
@@ -223,14 +224,14 @@ class webserverHandler(BaseHTTPRequestHandler):
                             pass #No DECIMALS                   
                     else:
                         resstr = str((newVal))
-                    valuelist[store]['info'][web[0]] = resstr
+                    valuelist[listname]['info'][web[0]] = resstr
             except Exception as err:
                 #no __WEB__ no fun ;-)
                 line_number = 0
                 stack_trace = traceback.extract_tb(err.__traceback__)
                 line_number = stack_trace[-1].lineno
                 #logger.debug(f"no Web no fun: {err} in {line_number}")
-            valuelist[store]['stat'] = {
+            valuelist[listname]['stat'] = {
                 'TIMEOUT': str(store_ds['Commons']['TIMEOUT']),
                 'Active':  str(store_ds['Commons']['Active']),
                 'Counter': tl.format_value(store_ds['Commons']['Counter'], mode="count"),
