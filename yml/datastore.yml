@@ -255,6 +255,9 @@ DataStores:
             DIV_DATA: "- - - - >"
         MyName:
             CSV_MODE: "CHANGE"
+        clearname: 
+            CURRENT_DATA: '~System'
+
         My_IP:
             CSV_MODE: "CHANGE"
         ProgName:
@@ -303,6 +306,9 @@ DataStores:
             DIV_DATA: "- - - - >"
         __Timings:
             CURRENT_DATA: "- - - - >"
+        clearname: 
+            CURRENT_DATA: '~CPU-Status'
+
         coretemp: 
             CSV_MODE: "COUNT"
             CNT: 1
@@ -347,6 +353,9 @@ DataStores:
                     [SELF, '§eth_Rx', CURRENT_DATA] ]
         __Devider:
             DIV_DATA: "- - - - >"
+        clearname: 
+            CURRENT_DATA: '~Netzwerk'
+
         eth_Tx:
             CSV_MODE: "COUNT"
             CNT: 1
@@ -375,6 +384,9 @@ DataStores:
                     [SELF, '§read', CURRENT_DATA] ]
         __Devider:
             DIV_DATA: "- - - - >"
+        clearname: 
+            CURRENT_DATA: '~Drives'
+
         write:
             CSV_MODE: "COUNT"
             CNT: 1
@@ -1260,6 +1272,8 @@ DataStores:
         __Devider:
             DIV_DATA: "- - - - >"
         json: 
+        clearname: 
+            CURRENT_DATA: 'Wetter'
         Temperature:
             CSV_MODE: 'CHANGE'
         Temperature_min:
@@ -1302,6 +1316,8 @@ DataStores:
                 - [DataStore Statistics, __Devider, DIV_DATA]
         __Devider:
             DIV_DATA: "- - - - >"
+        clearname: 
+            CURRENT_DATA: '~Datenbank'
         updated DataSets:
         updated Data:
         changed Data:
