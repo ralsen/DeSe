@@ -709,6 +709,36 @@ ShellyPlugMG3-70AF09E1AFF0:
     color: '#0000FF'                # color of the line in the graph.
     Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
 
+ShellyPlugMG3-08927257EFAC:
+  room: Keller                  # to witch category the device belongs to. this is used for grouping devices together.
+  floor: KG                  # to witch category the device belongs to. this is used for grouping devices together.
+  subcat: 
+    - Power
+  split:
+    - [Waschmaschine_consumption, channel_1]
+    - [Waschmaschine_power, channel_0]
+  TimeText:
+    - [4, hour]
+    - [1, day]
+    - [1, week]
+    - [1, month]
+    - [1, year]
+    - [5, year]
+  channel_0:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Power'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: apower                  # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    color: '#00FF00'                # color of the line in the graph.
+    Unit: W                         # unit of measurement for the channel, which is displayed on the legend of the graph.
+  channel_1:
+    ID: ''                          # identifier for the channel, if False = ignore this channel else for future use
+    Name: 'Total energy'            # name of the channel that is to be displayed in the legend of the graph.
+    rrd_DS: aenergy_total           # data source name in the RRD file. this is used to fetch the data for this channel from the RRD file.
+    CDEF: "aenergy_totaln=aenergy_total,1000,*"    
+    style: 'AREA'
+    color: '#0000FF'                # color of the line in the graph.
+    Unit: Wh                        # unit of measurement for the channel, which is displayed on the legend of the graph.
+
 ShellyPlugMG3-70AF09E0B190:
   category: energy                  # to witch category the device belongs to. this is used for grouping devices together.
   split:
