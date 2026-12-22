@@ -46,6 +46,7 @@ class SystemMonitoring:
             data["~system"]["uptime_sys"] = int(now - psutil.boot_time())
             data["~system"]["uptime_app"] = int(now - self.sys_service.pick("starttime_ticks", "CURRENT_DATA")[1])
             self.sys_service.handle_DataSet(data)
+            logger.debug(f"System Service: {data}")
             if stop_event.wait(self.sysmonsleep):
                 break            
             
@@ -57,6 +58,7 @@ class SystemMonitoring:
             self.cpu_temp = get_temps()  # Dictionary
             data["~cpustats"]["coretemp"] = self.cpu_temp["cpu_thermal"][0][1]
             self.cpu_service.handle_DataSet(data)
+            logger.debug(f"CPU Service: {data}")
             if stop_event.wait(self.cpumonsleep):
                 break            
 
@@ -121,6 +123,7 @@ class SystemMonitoring:
 def get_loadavg():
     if hasattr(os, "getloadavg"):
         load1, load5, load15 = os.getloadavg()
+        logger.debug(f"Load average: 1 min: {load1}, 5 min: {load5}, 15 min: {load15}")
         return load1, load5, load15
     else: 
         logger.error("load average is not available on this system")
