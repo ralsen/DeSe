@@ -58,7 +58,6 @@ class webserverHandler(BaseHTTPRequestHandler):
         self.cfg = cfg 
         logger.debug(f"set_cfg called with cfg: {cfg}")
         
-
     def fetch_rrd(self, filename, start="-1w", end="now", cf="AVERAGE"):
         logger.debug(f"Fetching RRD data: file={filename}, start={start}, end={end}, cf={cf}")
         cmd = [
@@ -184,6 +183,9 @@ class webserverHandler(BaseHTTPRequestHandler):
             output += f'<h2> Okay, got your data at: {str(time.time())}</h2>'
             output += '</body></html>'
             self.wfile.write(output.encode())
+            if "clearname" not in data:
+                logger.debug(f"no 'clearname' specified in this dataset\n{data}. Is it an ESP device? Please check your configuration.")
+                return
             try:
                 data['name']
                 data['Type']
@@ -230,14 +232,14 @@ class webserverHandler(BaseHTTPRequestHandler):
                 line_number = 0
                 stack_trace = traceback.extract_tb(err.__traceback__)
                 line_number = stack_trace[-1].lineno
-                #logger.debug(f"no Web no fun: {err} in {line_number}")
             valuelist[listname]['stat'] = {
                 'TIMEOUT': str(store_ds['Commons']['TIMEOUT']),
-                'Active':  str(store_ds['Commons']['Active']),
                 'Counter': tl.format_value(store_ds['Commons']['Counter'], mode="count"),
-                'lastUPD': str(store_ds['Commons']['lastUPD']).split('.', 1)[0]
+                'lastUPD': str(store_ds['Commons']['lastUPD']).split('.', 1)[0],
+                'Active':  str(store_ds['Commons']['Active'])
             }
         #print("fertich")
+        logger.debug(f"Device Info: {valuelist}")
         return dict(sorted(valuelist.items(), key=lambda item: item[0]))
 
     def getDiaList(self) -> list:
