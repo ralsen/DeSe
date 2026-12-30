@@ -183,9 +183,6 @@ class webserverHandler(BaseHTTPRequestHandler):
             output += f'<h2> Okay, got your data at: {str(time.time())}</h2>'
             output += '</body></html>'
             self.wfile.write(output.encode())
-            if "clearname" not in data:
-                logger.debug(f"no 'clearname' specified in this dataset\n{data}. Is it an ESP device? Please check your configuration.")
-                return
             try:
                 data['name']
                 data['Type']

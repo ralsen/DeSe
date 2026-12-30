@@ -165,6 +165,7 @@ DataStores:
         name:                   # this is the full name "Devicename+MAC"
         hostname:               # this is the Devicename only, given by user    
         clearname:              # this is the clear name, given by user
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -442,7 +443,8 @@ DataStores:
             CSV_MODE: 'CHANGE'
         hostname:               # this is the Devicename only, given by user    
             CSV_MODE: 'CHANGE'
-        clearname:              # this is the clear name, given by user
+        clearname: 
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -527,6 +529,7 @@ DataStores:
         name:                   # this is the full name "Devicename+MAC"
         hostname:               # this is the Devicename only, given by user    
         clearname:              # this is the clear name, given by user
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -621,6 +624,7 @@ DataStores:
         hostname:               # this is the Devicename only, given by user    
             CSV_MODE: 'CHANGE'
         clearname:              # this is the clear name, given by user
+            CURRENT_DATA: ''
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -720,6 +724,7 @@ DataStores:
         hostname:               # this is the Devicename only, given by user    
             CSV_MODE: 'CHANGE'
         clearname:              # this is the clear name, given by user
+            CURRENT_DATA: ''
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -825,6 +830,7 @@ DataStores:
         hostname:               # this is the Devicename only, given by user    
             CSV_MODE: 'CHANGE'
         clearname:               # this is the Devicename only, given by user    
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         IP: 
             CSV_MODE: 'CHANGE'
@@ -913,6 +919,7 @@ DataStores:
         name:                 
             CSV_MODE: 'CHANGE'
         clearname:                 
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         Hardware:                 
             CSV_MODE: 'CHANGE'
@@ -972,6 +979,7 @@ DataStores:
         name:                 
             CSV_MODE: 'CHANGE'
         clearname:                 
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
@@ -1090,6 +1098,7 @@ DataStores:
         name:                 
             CSV_MODE: 'CHANGE'
         clearname:             
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
@@ -1189,6 +1198,7 @@ DataStores:
         name:                 
             CSV_MODE: 'CHANGE'
         clearname:             
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
@@ -1225,6 +1235,7 @@ DataStores:
         name:                 
             CSV_MODE: 'CHANGE'
         clearname:             
+            CURRENT_DATA: ''             # this is the clear name, given by user
             CSV_MODE: 'CHANGE'
         Type:                 
             CSV_MODE: 'CHANGE'
